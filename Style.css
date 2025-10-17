@@ -1,0 +1,50 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+text-align: center ;
+background-color: beige;
+}
+header {
+text font: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+h1 {
+	color: darkred;
+}
+header img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 70px;
+}
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: firebrick;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+h1 {
+  background-color: darkgray;
+}
+p {
+	font-size: 30px;
+}
+section video{
+  margin: 30px auto;
+  text-align: center;
+  border-radius: 20px;
+}
+
+h2 {
+  color: darkred;
+  margin-bottom: 10px;
+}
+footer {
+  color:blanchedalmond;
+  background-color:darkslategray;
+  padding: 10px;
+}
+footer p{
+	font-size: 0.9em;
+}
